@@ -1,0 +1,10 @@
+<svg width="1440" height="672" viewBox="0 0 1440 672" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="blog-background-gradient" x1="720" y1="0" x2="720" y2="672" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EFF5FB"/>
+      <stop offset="0.78" stop-color="#EFF5FB"/>
+      <stop offset="1" stop-color="#EFF5FB" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 112C235 92 489 70 720 86C952 102 1198 104 1440 78V672H0V112Z" fill="url(#blog-background-gradient)"/>
+</svg>
